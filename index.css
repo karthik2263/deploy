@@ -1,0 +1,80 @@
+#title{
+    text-align: center;
+    color: rgb(19, 5, 2);
+    
+    
+}
+#head{
+    background: linear-gradient(to right, rgb(214, 53, 225),rgb(227, 47, 23));
+    padding: 1px;
+    border-radius: 10px;
+    margin-bottom: 2px;
+}
+body h1{
+    font-size: 30px;
+    background-color: linear-gradient(to right,red,purple);
+}
+li:hover{
+    color: blue;
+    background-color: rgb(146, 235, 138);
+    cursor: pointer;
+}
+div th{
+    
+    background-color: rgb(136, 186, 230);
+    
+}
+#td1:hover{
+    background-color: rgb(204, 85, 85);
+}
+#td2:hover{
+    background-color: rgb(213, 217, 13);
+}
+#td3:hover{
+    background-color: rgb(22, 170, 20);
+}
+#td4:hover{
+    background-color: rgb(6, 167, 236);
+}
+#td5:hover{
+    background-color: rgb(190, 22, 22);
+}
+#td6:hover{
+    background-color: rgb(29, 76, 232);
+}
+#td7:hover{
+    background-color: rgb(196, 39, 8);
+}
+#td8:hover{
+    background-color: rgb(19, 139, 165);
+}
+#td9:hover{
+    background-color: rgb(238, 75, 21);
+}
+
+li::marker{
+    content: "💀 ";
+    cursor: pointer;
+}
+button{
+    background: linear-gradient(to right, rgb(57, 130, 190) , rgb(225, 168, 82));
+    border-radius: 10px;
+    width: 100px;
+    height: 30px;
+    cursor: pointer;
+    margin-left: 600px;
+    width: 200px;
+    height: 100px;
+}
+button:hover{
+    background: linear-gradient(to right, rgb(48, 206, 58) , rgb(225, 168, 82));
+    
+    
+}
+table {
+    border-radius: 10px;
+    width: 50%;
+    height: 300px;
+    margin-left: 330px;
+}
+
